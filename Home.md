@@ -1,5 +1,7 @@
 # ThunderLisp Documentation
 
+ThunderLisp is a naive Lisp focused on performance on Unix systems. ThunderLisp aims to be fast to compile, fast to run, and generate easy to read assembly.
+
 Table of Contents
 1. [Installation](https://google.com)
 2. [Getting Started](https://google.com)
